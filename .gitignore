@@ -1,6 +1,6 @@
 artifinder/node_modules/*
 artifinder/dist/*
-.firebase/*
+.firebase/
 artifinder/dist/index.html
 functions/node_modules/*
 firebase-debug.log
